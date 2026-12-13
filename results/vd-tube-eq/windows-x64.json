@@ -1,0 +1,88 @@
+{
+  "arch": "x86_64",
+  "checks": [
+    {
+      "check": "scan",
+      "detail": "1 class(es) in 64 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "instantiate",
+      "detail": "1 of 1 class(es) loaded; slowest 6 ms",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "audio",
+      "detail": "finite output, peak 0.38, 5.5% of one core at 48 kHz/512",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "rates",
+      "detail": "44.1 kHz / 64 and 96 kHz / 1024 run",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "state",
+      "detail": "1002 bytes; 8 changed parameters (of 26) restore",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "editor",
+      "detail": "opened in 230 ms and stays open",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "screenshot",
+      "detail": "996x752 (clipped by the screen edge)",
+      "ok": true,
+      "warn": false
+    },
+    {
+      "check": "teardown",
+      "detail": "closed and unloaded cleanly",
+      "ok": true,
+      "warn": false
+    }
+  ],
+  "classes": [
+    {
+      "category": "Fx|EQ",
+      "cid": "01EFCDAB8291EBFA5644617556455131",
+      "file": "VD Tube EQ.vst3",
+      "kind": "effect",
+      "name": "VD Tube EQ",
+      "vendor": "VD Audio"
+    }
+  ],
+  "metrics": {
+    "block_us_max": 702.7,
+    "block_us_mean": 591.4,
+    "classes": 1,
+    "cpu_pct": 5.5,
+    "editor_open_ms": 229.6,
+    "instantiate_ms": 6.4,
+    "output_peak": 0.379,
+    "params": 26,
+    "scan_ms": 64.3,
+    "state_bytes": 1002,
+    "window_size": [
+      996,
+      767
+    ]
+  },
+  "os": "windows",
+  "screenshot": true,
+  "seconds": 4.6,
+  "status": "works",
+  "synkopa": "0.9.56",
+  "tool": "synkopa-plugin-check",
+  "version": "1.0.4",
+  "date": "2026-12-13",
+  "platform": "windows-x64"
+}

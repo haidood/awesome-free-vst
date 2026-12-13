@@ -1,231 +1,241 @@
 {
  "aeolus": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "Archie3d/aeolus_plugin",
-  "stars": 173
+  "stars": 174
  },
  "aida-x": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "AidaDSP/AIDA-X",
   "stars": 280
  },
  "airwindows-consolidated": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "baconpaul/airwin2rack",
   "stars": 767
  },
  "box-of-bass": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "boxofrules/box-of-bass",
   "stars": 1
  },
  "br108": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "boxofrules/br108",
   "stars": 3
  },
  "byod": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "Chowdhury-DSP/BYOD",
-  "stars": 601
+  "stars": 602
  },
  "ca-72": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "idlefoundry/ca-72",
-  "stars": 237
+  "stars": 240
  },
  "cardinal": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "DISTRHO/Cardinal",
-  "stars": 3305
+  "stars": 3308
  },
  "chow-tape-model": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "jatinchowdhury18/AnalogTapeModel",
-  "stars": 1478
+  "stars": 1482
  },
  "dexed": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "asb2m10/dexed",
-  "stars": 3713
+  "stars": 3715
  },
  "dragonfly-reverb": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "michaelwillis/dragonfly-reverb",
   "stars": 1183
  },
  "filtr": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "tiagolr/filtr",
   "stars": 186
  },
  "fire": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "jerryuhoo/Fire",
-  "stars": 657
+  "stars": 658
  },
  "focus": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "boxofrules/focus",
   "stars": 0
  },
  "gate12": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "tiagolr/gate12",
   "stars": 334
  },
  "geonkick": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "Geonkick-Synthesizer/geonkick",
-  "stars": 203
+  "stars": 204
  },
  "intersect": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "tucktuckg00se/INTERSECT",
   "stars": 359
  },
  "jc303": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "midilab/jc303",
   "stars": 326
  },
  "maim": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "ArdenButterfield/Maim",
   "stars": 394
  },
  "master-me": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "trummerschlunk/master_me",
-  "stars": 773
+  "stars": 774
  },
  "memo-upscale": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "boxofrules/memo-upscale",
   "stars": 0
  },
  "noise-repellent": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "lucianodato/noise-repellent",
-  "stars": 584
+  "stars": 585
  },
  "ob-xf": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "surge-synthesizer/OB-Xf",
-  "stars": 549
+  "stars": 551
  },
  "overtonium": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "benjamindehli/overtonium",
-  "stars": 89
+  "stars": 90
  },
  "peakeater": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "vvvar/PeakEater",
-  "stars": 476
+  "stars": 477
  },
  "perceptomap": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "hqrrr/PerceptoMap",
   "stars": 85
  },
  "picking-fingers": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "boxofrules/picking-fingers",
   "stars": 0
  },
  "plenio-vst3": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "jplenio/Plenio-Music-Production-System",
   "stars": 152
  },
  "qdelay": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "tiagolr/qdelay",
-  "stars": 173
+  "stars": 174
  },
  "reevr": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "tiagolr/reevr",
   "stars": 309
  },
  "ripplerx": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "tiagolr/ripplerx",
-  "stars": 677
+  "stars": 681
  },
  "sfizz": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "sfztools/sfizz-ui",
   "stars": 104
  },
  "six-sines": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "baconpaul/six-sines",
-  "stars": 318
+  "stars": 319
  },
  "smexoscope": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "hollance/sMexoscope",
   "stars": 86
  },
  "stochas": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "surge-synthesizer/stochas",
   "stars": 569
  },
  "surge-xt": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "surge-synthesizer/surge",
-  "stars": 4215
+  "stars": 4219
  },
  "time12": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "tiagolr/time12",
   "stars": 323
  },
  "uhhyou-plugins": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "ryukau/VSTPlugins",
   "stars": 395
  },
  "unravel": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "themightyzq/unravel-vst",
   "stars": 21
  },
+ "vd-mid-tube-eq": {
+  "date": "2026-12-13",
+  "repo": "vadzaa-jpg/vd-audio-downloads",
+  "stars": 0
+ },
+ "vd-tube-eq": {
+  "date": "2026-12-13",
+  "repo": "vadzaa-jpg/vd-audio-downloads",
+  "stars": 0
+ },
  "warpcore": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "ManasWolrd/WarpCore",
   "stars": 73
  },
  "wetdelay": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "yonie/WetDelay",
   "stars": 44
  },
  "wetreverb": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "yonie/WetReverb",
   "stars": 39
  },
  "wolf-shaper": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "wolf-plugins/wolf-shaper",
   "stars": 267
  },
  "zl-compressor": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "ZL-Audio/ZLCompressor",
   "stars": 246
  },
  "zl-equalizer": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "ZL-Audio/ZLEqualizer",
-  "stars": 1113
+  "stars": 1117
  },
  "zl-splitter": {
-  "date": "2026-12-11",
+  "date": "2026-12-13",
   "repo": "ZL-Audio/ZLSplitter",
   "stars": 172
  }
