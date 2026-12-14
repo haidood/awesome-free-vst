@@ -1,241 +1,241 @@
 {
  "aeolus": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "Archie3d/aeolus_plugin",
   "stars": 174
  },
  "aida-x": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "AidaDSP/AIDA-X",
   "stars": 280
  },
  "airwindows-consolidated": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "baconpaul/airwin2rack",
   "stars": 767
  },
  "box-of-bass": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "boxofrules/box-of-bass",
   "stars": 1
  },
  "br108": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "boxofrules/br108",
   "stars": 3
  },
  "byod": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "Chowdhury-DSP/BYOD",
   "stars": 602
  },
  "ca-72": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "idlefoundry/ca-72",
-  "stars": 240
+  "stars": 241
  },
  "cardinal": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "DISTRHO/Cardinal",
-  "stars": 3308
+  "stars": 3310
  },
  "chow-tape-model": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "jatinchowdhury18/AnalogTapeModel",
-  "stars": 1482
+  "stars": 1484
  },
  "dexed": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "asb2m10/dexed",
-  "stars": 3715
+  "stars": 3716
  },
  "dragonfly-reverb": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "michaelwillis/dragonfly-reverb",
-  "stars": 1183
+  "stars": 1186
  },
  "filtr": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "tiagolr/filtr",
-  "stars": 186
+  "stars": 187
  },
  "fire": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "jerryuhoo/Fire",
-  "stars": 658
+  "stars": 659
  },
  "focus": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "boxofrules/focus",
   "stars": 0
  },
  "gate12": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "tiagolr/gate12",
-  "stars": 334
+  "stars": 335
  },
  "geonkick": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "Geonkick-Synthesizer/geonkick",
-  "stars": 204
+  "stars": 205
  },
  "intersect": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "tucktuckg00se/INTERSECT",
-  "stars": 359
+  "stars": 360
  },
  "jc303": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "midilab/jc303",
   "stars": 326
  },
  "maim": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "ArdenButterfield/Maim",
   "stars": 394
  },
  "master-me": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "trummerschlunk/master_me",
   "stars": 774
  },
  "memo-upscale": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "boxofrules/memo-upscale",
   "stars": 0
  },
  "noise-repellent": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "lucianodato/noise-repellent",
   "stars": 585
  },
  "ob-xf": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "surge-synthesizer/OB-Xf",
-  "stars": 551
+  "stars": 552
  },
  "overtonium": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "benjamindehli/overtonium",
   "stars": 90
  },
  "peakeater": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "vvvar/PeakEater",
   "stars": 477
  },
  "perceptomap": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "hqrrr/PerceptoMap",
   "stars": 85
  },
  "picking-fingers": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "boxofrules/picking-fingers",
   "stars": 0
  },
  "plenio-vst3": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "jplenio/Plenio-Music-Production-System",
-  "stars": 152
+  "stars": 153
  },
  "qdelay": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "tiagolr/qdelay",
-  "stars": 174
+  "stars": 177
  },
  "reevr": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "tiagolr/reevr",
-  "stars": 309
+  "stars": 311
  },
  "ripplerx": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "tiagolr/ripplerx",
-  "stars": 681
+  "stars": 682
  },
  "sfizz": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "sfztools/sfizz-ui",
   "stars": 104
  },
  "six-sines": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "baconpaul/six-sines",
   "stars": 319
  },
  "smexoscope": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "hollance/sMexoscope",
   "stars": 86
  },
  "stochas": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "surge-synthesizer/stochas",
   "stars": 569
  },
  "surge-xt": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "surge-synthesizer/surge",
-  "stars": 4219
+  "stars": 4223
  },
  "time12": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "tiagolr/time12",
-  "stars": 323
+  "stars": 324
  },
  "uhhyou-plugins": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "ryukau/VSTPlugins",
   "stars": 395
  },
  "unravel": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "themightyzq/unravel-vst",
   "stars": 21
  },
  "vd-mid-tube-eq": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "vadzaa-jpg/vd-audio-downloads",
   "stars": 0
  },
  "vd-tube-eq": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "vadzaa-jpg/vd-audio-downloads",
   "stars": 0
  },
  "warpcore": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "ManasWolrd/WarpCore",
   "stars": 73
  },
  "wetdelay": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "yonie/WetDelay",
   "stars": 44
  },
  "wetreverb": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "yonie/WetReverb",
   "stars": 39
  },
  "wolf-shaper": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "wolf-plugins/wolf-shaper",
   "stars": 267
  },
  "zl-compressor": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "ZL-Audio/ZLCompressor",
-  "stars": 246
+  "stars": 247
  },
  "zl-equalizer": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "ZL-Audio/ZLEqualizer",
   "stars": 1117
  },
  "zl-splitter": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "repo": "ZL-Audio/ZLSplitter",
   "stars": 172
  }

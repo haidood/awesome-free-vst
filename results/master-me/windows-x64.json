@@ -9,13 +9,13 @@
     },
     {
       "check": "instantiate",
-      "detail": "1 of 1 class(es) loaded; slowest 62 ms",
+      "detail": "1 of 1 class(es) loaded; slowest 55 ms",
       "ok": true,
       "warn": false
     },
     {
       "check": "audio",
-      "detail": "finite output, peak 0.34, 23.5% of one core at 48 kHz/512",
+      "detail": "finite output, peak 0.34, 23.6% of one core at 48 kHz/512",
       "ok": true,
       "warn": false
     },
@@ -33,13 +33,13 @@
     },
     {
       "check": "editor",
-      "detail": "opened in 156 ms and stays open",
+      "detail": "opened in 142 ms and stays open",
       "ok": true,
       "warn": false
     },
     {
       "check": "screenshot",
-      "detail": "1008x627 (clipped by the screen edge)",
+      "detail": "1008x639 (clipped by the screen edge)",
       "ok": true,
       "warn": false
     },
@@ -61,28 +61,28 @@
     }
   ],
   "metrics": {
-    "block_us_max": 3709.1,
-    "block_us_mean": 2502.3,
+    "block_us_max": 3337.0,
+    "block_us_mean": 2518.8,
     "classes": 1,
-    "cpu_pct": 23.5,
-    "editor_open_ms": 156.1,
-    "instantiate_ms": 62.5,
+    "cpu_pct": 23.6,
+    "editor_open_ms": 141.8,
+    "instantiate_ms": 55.5,
     "output_peak": 0.335,
     "params": 61,
-    "scan_ms": 120.0,
+    "scan_ms": 119.6,
     "state_bytes": 1288,
     "window_size": [
       1030,
-      627
+      639
     ]
   },
   "os": "windows",
   "screenshot": true,
   "seconds": 5.4,
   "status": "works",
-  "synkopa": "0.9.52",
+  "synkopa": "0.9.58",
   "tool": "synkopa-plugin-check",
   "version": "1.3.1",
-  "date": "2026-12-09",
+  "date": "2026-12-14",
   "platform": "windows-x64"
 }
